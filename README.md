@@ -22,7 +22,7 @@ Desenvolvedor de soluções digitais desde 2005, graduado em Sistemas de Informa
 
 ## Portfólio de soluções
 
-Explore 43 registros de projetos, componentes, iniciativas e áreas de atuação, organizados por especialidade. Cada item possui uma descrição técnica própria com funcionalidades e tecnologias. Os registros incluem soluções em diferentes estágios de desenvolvimento, homologação e publicação.
+Explore 52 registros de projetos, componentes, iniciativas e áreas de atuação, organizados por especialidade. Cada item possui uma descrição técnica própria com funcionalidades e tecnologias. Os registros incluem soluções em diferentes estágios de desenvolvimento, homologação e publicação.
 
 | Especialidade | Registros | Documentação |
 |---|---:|---|
@@ -31,6 +31,7 @@ Explore 43 registros de projetos, componentes, iniciativas e áreas de atuação
 | Sistemas imobiliários, CRM e integrações de portais | 7 | [Acessar projetos](projetos/imobiliario.md) |
 | Inteligência artificial, SEO técnico e automação digital | 4 | [Acessar projetos](projetos/ia-seo.md) |
 | Design instrucional, desenvolvimento web e sistemas digitais | 5 | [Acessar projetos](projetos/educacao-web.md) |
+| Sites, lojas virtuais e projetos web | 9 | [Acessar cases](projetos/sites.md) |
 
 ### 01 — Moodle, LMS e tecnologia educacional
 
@@ -109,6 +110,24 @@ Explore 43 registros de projetos, componentes, iniciativas e áreas de atuação
 | [Do Zero ao Primeiro Negócio Online](projetos/educacao-web.md#publicacao) | Publicação autoral sobre empreendedorismo digital, tecnologia e automação. |
 
 [Documentação completa — Design instrucional, desenvolvimento web e sistemas digitais](projetos/educacao-web.md)
+
+### 06 — Sites, lojas virtuais e projetos web
+
+Cases de desenvolvimento, evolução e administração de sites institucionais, portais, lojas virtuais e plataformas educacionais.
+
+| Projeto | Segmento | Site |
+|---|---|---|
+| [Nascer Doula](projetos/sites.md#nascer-doula) | Educação e formação profissional | [nascerdoula.com.br](https://nascerdoula.com.br/) |
+| [Si Fortuna Reborns](projetos/sites.md#simone-fortuna) | E-commerce especializado | [simonefortuna.com.br](https://simonefortuna.com.br/) |
+| [Dicas de Vida](projetos/sites.md#dicas-de-vida) | Portal editorial, e-commerce e IA | [dicasdevida.com.br](https://dicasdevida.com.br/) |
+| [Edherlemann Soluções Digitais](projetos/sites.md#edherlemann) | Site institucional e catálogo de produtos digitais | [edherlemann.com.br](https://edherlemann.com.br/) |
+| [Paraíso das Águas Pousada](projetos/sites.md#paraiso-das-aguas) | Turismo, lazer e reservas | [paraisodasaguaspousada.com.br](https://paraisodasaguaspousada.com.br/) |
+| [Julia Remijo](projetos/sites.md#julia-remijo) | Site profissional e educação | [juliaremijo.com.br](https://juliaremijo.com.br/) |
+| [Imóveis Vila Velha Vitória](projetos/sites.md#imoveis-vila-velha) | Portal imobiliário e CRM | [imoveisvilavelhaes.com.br](https://imoveisvilavelhaes.com.br/) |
+| [Escola Padrão](projetos/sites.md#escola-padrao) | Educação profissional e comércio eletrônico educacional | [www.escolapadrao.com.br](https://www.escolapadrao.com.br/) |
+| [Rally Locadora](projetos/sites.md#rally-locadora) | Site institucional e serviços automotivos | [rallylocadora.com.br](https://rallylocadora.com.br/) |
+
+[Documentação completa — Sites, lojas virtuais e projetos web](projetos/sites.md)
 
 ## Formação, certificação e produção autoral
 
