@@ -22,41 +22,93 @@ Desenvolvedor de soluções digitais desde 2005, graduado em Sistemas de Informa
 
 ## Portfólio de soluções
 
-### 01 — Moodle e tecnologia educacional
+Explore 43 registros de projetos, componentes, iniciativas e áreas de atuação, organizados por especialidade. Cada item possui uma descrição técnica própria com funcionalidades e tecnologias. Os registros incluem soluções em diferentes estágios de desenvolvimento, homologação e publicação.
 
-| Projeto / componente | Escopo técnico |
+| Especialidade | Registros | Documentação |
+|---|---:|---|
+| Moodle, LMS e tecnologia educacional | 16 | [Acessar projetos](projetos/moodle.md) |
+| WordPress, WooCommerce e desenvolvimento de plugins | 11 | [Acessar projetos](projetos/wordpress.md) |
+| Sistemas imobiliários, CRM e integrações de portais | 7 | [Acessar projetos](projetos/imobiliario.md) |
+| Inteligência artificial, SEO técnico e automação digital | 4 | [Acessar projetos](projetos/ia-seo.md) |
+| Design instrucional, desenvolvimento web e sistemas digitais | 5 | [Acessar projetos](projetos/educacao-web.md) |
+
+### 01 — Moodle, LMS e tecnologia educacional
+
+| Projeto / competência | Descrição |
 |---|---|
-| Edherlemann Moodle Suite | Ecossistema modular de personalização, gestão educacional e experiência de aprendizagem |
-| Edherlemann Theme | Interface responsiva, navegação, identidade visual e personalização do ambiente Moodle |
-| Learning Format | Formato de curso com organização visual, navegação e acompanhamento do progresso |
-| Learning Manager | Painéis administrativos e fluxos de gestão de usuários e cursos |
-| CRM Educacional | Acompanhamento da jornada dos alunos e organização de informações educacionais |
-| Trilhas de aprendizagem | Organização sequencial de cursos, matrículas, prazos e indicadores de conclusão |
-| Course Builder | Proposta de autoria assistida por IA e estruturação de cursos |
-| Email Pro | Configuração de notificações e personalização de comunicações educacionais |
-| Cursos presenciais | Controle de frequência por QR Code e acompanhamento de presença |
-| Peso das atividades | Gestão de critérios e pesos de avaliações |
-| Busca avançada de usuários | Pesquisa administrativa por diferentes identificadores, incluindo nome, e-mail e CPF |
-| Degustação de cursos | Acesso temporário a conteúdos educacionais |
-| Question Bank Cleaner | Ferramentas de manutenção e organização do banco de questões |
-| Moodle Connect | Iniciativa de integração de ferramentas de IA com Moodle via MCP |
+| [Edherlemann Moodle Suite](projetos/moodle.md#moodle-suite) | Ecossistema de extensões para modernizar a experiência de aprendizagem e a gestão educacional. |
+| [Edherlemann Theme](projetos/moodle.md#edherlemann-theme) | Tema Moodle personalizado para plataformas de educação corporativa. |
+| [Learning Format](projetos/moodle.md#learning-format) | Formato de curso orientado a módulos, conteúdos e progresso do estudante. |
+| [Edherlemann Hotmart — formato de curso](projetos/moodle.md#edherlemann-hotmart) | Formato de curso inspirado em interfaces modernas de plataformas de conteúdo digital. |
+| [Learning Manager](projetos/moodle.md#learning-manager) | Painel administrativo para gestão de ambientes educacionais. |
+| [CRM Educacional](projetos/moodle.md#crm-educacional) | Organização e acompanhamento da jornada de aprendizagem. |
+| [Trilhas de aprendizagem](projetos/moodle.md#trilhas) | Orquestração de jornadas que reúnem vários cursos Moodle. |
+| [Course Builder](projetos/moodle.md#course-builder) | Iniciativa de criação de cursos assistida por inteligência artificial. |
+| [Email Pro](projetos/moodle.md#email-pro) | Personalização das comunicações e notificações do Moodle. |
+| [Cursos Presenciais — local_presencial](projetos/moodle.md#cursos-presenciais) | Extensão para gestão de sessões de treinamento presencial. |
+| [Peso das Atividades](projetos/moodle.md#peso-atividades) | Ferramenta de apoio à configuração de avaliações. |
+| [Busca Avançada de Usuários](projetos/moodle.md#busca-usuarios) | Pesquisa administrativa de usuários em plataformas Moodle. |
+| [Degustação de cursos](projetos/moodle.md#degustacao) | Controle de acesso temporário a conteúdos educacionais. |
+| [Question Bank Cleaner](projetos/moodle.md#question-bank-cleaner) | Ferramenta de manutenção do banco de questões. |
+| [Plugin Hub Server](projetos/moodle.md#plugin-hub-server) | Infraestrutura de distribuição e gestão de extensões. |
+| [Moodle Connect](projetos/moodle.md#moodle-connect) | Iniciativa de integração de Moodle com assistentes de inteligência artificial. |
 
-[Ver documentação do portfólio Moodle](projetos/moodle.md)
+[Documentação completa — Moodle, LMS e tecnologia educacional](projetos/moodle.md)
 
-### 02 — WordPress, WooCommerce e integrações
+### 02 — WordPress, WooCommerce e desenvolvimento de plugins
 
-| Projeto | Escopo técnico |
+| Projeto / competência | Descrição |
 |---|---|
-| Course Sync for Moodle | Integração de ambientes de comércio eletrônico e aprendizagem |
-| Woo Moodle Integration PRO | Automação de fluxos comerciais e educacionais |
-| Pix Gateway | Pagamentos PIX e regras comerciais no checkout |
-| Multi Shipping | Regras de frete, prazos e personalização do checkout |
-| Edimobi | Portal imobiliário, CRM, permissões, integrações XML, APIs e webhooks |
-| CRM de cobranças | Gestão de contratos, recebimentos, cobranças e automações |
-| Plugin Hub | Centralização da distribuição, licenciamento e atualização de plugins |
-| PWA | Recursos para aplicações web instaláveis |
+| [EdHerlemann Course Sync for Moodle](projetos/wordpress.md#course-sync) | Plugin publicado no diretório oficial WordPress.org para integração WooCommerce–Moodle. |
+| [Woo Moodle Integration PRO](projetos/wordpress.md#woo-moodle-pro) | Solução de integração comercial e educacional. |
+| [Pix Gateway / Pix Direto](projetos/wordpress.md#pix-gateway) | Soluções de pagamento PIX para WooCommerce. |
+| [Administrador Master](projetos/wordpress.md#administrador-master) | Projeto de administração e controle de acesso WordPress. |
+| [Edherlemann Multi Shipping](projetos/wordpress.md#multi-shipping) | Plugin para gestão de modalidades de frete e prazos. |
+| [WooCommerce Premium Layout](projetos/wordpress.md#premium-layout) | Projeto de personalização da experiência de compra. |
+| [Recovery — recuperação de carrinhos](projetos/wordpress.md#recovery) | Solução voltada ao acompanhamento de compras não concluídas. |
+| [Edherlemann Billing CRM](projetos/wordpress.md#billing-crm) | Sistema de gestão de contratos e cobranças recorrentes. |
+| [Plugin Hub Client](projetos/wordpress.md#plugin-hub-client) | Componente cliente para gestão de extensões. |
+| [PWA para WordPress](projetos/wordpress.md#pwa) | Recursos para transformar sites em experiências web instaláveis. |
+| [Shopee Affiliate](projetos/wordpress.md#shopee-affiliate) | Projeto de apoio à curadoria e publicação de produtos afiliados. |
 
-[Ver documentação de WordPress e integrações](projetos/wordpress.md)
+[Documentação completa — WordPress, WooCommerce e desenvolvimento de plugins](projetos/wordpress.md)
+
+### 03 — Sistemas imobiliários, CRM e integrações de portais
+
+| Projeto / competência | Descrição |
+|---|---|
+| [Edimobi / Horizonte](projetos/imobiliario.md#edimobi) | Ecossistema de portal e CRM imobiliário. |
+| [Imóveis Core](projetos/imobiliario.md#imoveis-core) | Projeto de núcleo funcional para gestão de imóveis. |
+| [Property Enhancer](projetos/imobiliario.md#property-enhancer) | Ferramenta de apoio à migração e adaptação de catálogos imobiliários. |
+| [Property Connect](projetos/imobiliario.md#property-connect) | Projeto de integração de catálogos com canais de divulgação. |
+| [Integração Órulo](projetos/imobiliario.md#orulo) | Projeto de integração com catálogo imobiliário externo. |
+| [Integrações de portais imobiliários](projetos/imobiliario.md#portais-imobiliarios) | Frente de engenharia de integração do ecossistema Edimobi. |
+| [Portal imobiliário gratuito e classificados](projetos/imobiliario.md#portal-classificados) | Conceito de produto para divulgação de imóveis e serviços especializados. |
+
+[Documentação completa — Sistemas imobiliários, CRM e integrações de portais](projetos/imobiliario.md)
+
+### 04 — Inteligência artificial, SEO técnico e automação digital
+
+| Projeto / competência | Descrição |
+|---|---|
+| [SmartSEO AI Analytics / SEO AI](projetos/ia-seo.md#smartseo) | Projeto de análise e otimização de sites com apoio de IA. |
+| [AI Ready / WP IA](projetos/ia-seo.md#ai-ready) | Projeto de preparação de sites para mecanismos de busca e sistemas de IA. |
+| [Automação editorial com IA](projetos/ia-seo.md#automacao-editorial) | Protótipo de geração e organização de conteúdo WordPress. |
+| [Conversão ChatGPT Ads para WooCommerce](projetos/ia-seo.md#chatgpt-ads) | Projeto de integração de mensuração de conversões. |
+
+[Documentação completa — Inteligência artificial, SEO técnico e automação digital](projetos/ia-seo.md)
+
+### 05 — Design instrucional, desenvolvimento web e sistemas digitais
+
+| Projeto / competência | Descrição |
+|---|---|
+| [Design instrucional e cursos EAD](projetos/educacao-web.md#design-instrucional) | Estruturação e produção de experiências de aprendizagem autoinstrucionais. |
+| [Sites, temas e interfaces WordPress](projetos/educacao-web.md#desenvolvimento-web) | Desenvolvimento e modernização de sites institucionais e comerciais. |
+| [Sustentação, segurança e migração de plataformas](projetos/educacao-web.md#sustentacao) | Serviços técnicos de manutenção e evolução de sistemas web e educacionais. |
+| [Sistema de reservas e ingressos digitais](projetos/educacao-web.md#ingressos) | Projeto de sistema para comercialização e gestão de experiências de lazer. |
+| [Do Zero ao Primeiro Negócio Online](projetos/educacao-web.md#publicacao) | Publicação autoral sobre empreendedorismo digital, tecnologia e automação. |
+
+[Documentação completa — Design instrucional, desenvolvimento web e sistemas digitais](projetos/educacao-web.md)
 
 ## Formação, certificação e produção autoral
 
