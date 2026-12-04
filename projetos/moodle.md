@@ -1,54 +1,246 @@
-# Moodle e tecnologia educacional
+# Moodle, LMS e tecnologia educacional
 
-[Voltar ao portfólio](../README.md)
+Desenvolvimento e personalização de plataformas de aprendizagem Moodle: temas, formatos de curso, plugins administrativos, avaliações, integrações e educação corporativa.
+
+[Voltar ao portfólio](../README.md) · [Contato profissional](../README.md#contato-profissional)
+
+## Índice de projetos
+
+- [Edherlemann Moodle Suite](#moodle-suite)
+- [Edherlemann Theme](#edherlemann-theme)
+- [Learning Format](#learning-format)
+- [Edherlemann Hotmart — formato de curso](#edherlemann-hotmart)
+- [Learning Manager](#learning-manager)
+- [CRM Educacional](#crm-educacional)
+- [Trilhas de aprendizagem](#trilhas)
+- [Course Builder](#course-builder)
+- [Email Pro](#email-pro)
+- [Cursos Presenciais — local_presencial](#cursos-presenciais)
+- [Peso das Atividades](#peso-atividades)
+- [Busca Avançada de Usuários](#busca-usuarios)
+- [Degustação de cursos](#degustacao)
+- [Question Bank Cleaner](#question-bank-cleaner)
+- [Plugin Hub Server](#plugin-hub-server)
+- [Moodle Connect](#moodle-connect)
+
+<a id="moodle-suite"></a>
 
 ## Edherlemann Moodle Suite
 
-Ecossistema de componentes educacionais voltado à experiência do estudante e à administração de plataformas Moodle. O trabalho envolve a separação de responsabilidades entre apresentação, formato de curso e funcionalidades administrativas.
+Ecossistema de extensões para modernizar a experiência de aprendizagem e a gestão educacional.
 
-- **Tema:** identidade visual, responsividade, navegação e interfaces de acesso à aprendizagem.
-- **Formato de curso:** organização de módulos, cartões, navegação entre atividades, progresso e retomada do estudo.
-- **Gestão educacional:** painéis e fluxos para usuários, cursos e acompanhamento acadêmico.
-- **Trilhas:** composição de cursos, matrículas, prazos individuais e acompanhamento de conclusão.
+**Escopo técnico e funcionalidades:** Separação entre tema, formato de curso, administração e extensões funcionais; integração dos componentes na navegação e nos fluxos de aprendizagem.
 
-Visão conceitual da solução (não representa uma implantação específica):
+**Tecnologias e competências:** PHP · Moodle · MySQL · HTML · CSS · JavaScript.
+
+**Situação ou referência:** Componentes em evolução e homologação.
+
+---
+
+<a id="edherlemann-theme"></a>
+
+## Edherlemann Theme
+
+Tema Moodle personalizado para plataformas de educação corporativa.
+
+**Escopo técnico e funcionalidades:** Identidade visual, login, navegação lateral, cartões de cursos, responsividade e adaptação da experiência para diferentes papéis.
+
+**Tecnologias e competências:** Moodle · PHP · CSS · JavaScript · UX/UI.
+
+---
+
+<a id="learning-format"></a>
+
+## Learning Format
+
+Formato de curso orientado a módulos, conteúdos e progresso do estudante.
+
+**Escopo técnico e funcionalidades:** Organização visual de atividades, navegação, indicadores de conclusão e retomada da aprendizagem.
+
+**Tecnologias e competências:** Moodle course formats · PHP · JavaScript · CSS.
+
+---
+
+<a id="edherlemann-hotmart"></a>
+
+## Edherlemann Hotmart — formato de curso
+
+Formato de curso inspirado em interfaces modernas de plataformas de conteúdo digital.
+
+**Escopo técnico e funcionalidades:** Navegação lateral por módulos, cartões de andamento e retomada da última atividade; evolução da visualização de conteúdos e vídeos.
+
+**Tecnologias e competências:** Moodle · PHP · HTML · CSS · JavaScript.
+
+**Situação ou referência:** Em evolução.
+
+---
+
+<a id="learning-manager"></a>
+
+## Learning Manager
+
+Painel administrativo para gestão de ambientes educacionais.
+
+**Escopo técnico e funcionalidades:** Fluxos de gestão de usuários, cursos, categorias e grupos; organização da administração conforme os papéis do ambiente.
+
+**Tecnologias e competências:** Moodle · PHP · MySQL · papéis e permissões.
+
+---
+
+<a id="crm-educacional"></a>
+
+## CRM Educacional
+
+Organização e acompanhamento da jornada de aprendizagem.
+
+**Escopo técnico e funcionalidades:** Centralização de informações acadêmicas, acompanhamento dos alunos e indicadores educacionais.
+
+**Tecnologias e competências:** Moodle · PHP · MySQL · relatórios.
+
+---
+
+<a id="trilhas"></a>
+
+## Trilhas de aprendizagem
+
+Orquestração de jornadas que reúnem vários cursos Moodle.
+
+**Escopo técnico e funcionalidades:** Escopo de ordenação de cursos, matrículas por coorte, chave ou CSV, prazos individuais, prorrogação e percentuais de progresso por etapa e jornada.
+
+**Tecnologias e competências:** Moodle · PHP · MySQL · conclusão e matrículas.
+
+**Situação ou referência:** Em desenvolvimento; descrição inclui requisitos em evolução.
+
+---
+
+<a id="course-builder"></a>
+
+## Course Builder
+
+Iniciativa de criação de cursos assistida por inteligência artificial.
+
+**Escopo técnico e funcionalidades:** Estruturação de módulos, atividades, conteúdos e avaliações a partir de objetivos de aprendizagem.
+
+**Tecnologias e competências:** Moodle · IA generativa · design instrucional.
+
+**Situação ou referência:** Iniciativa em desenvolvimento.
+
+---
+
+<a id="email-pro"></a>
+
+## Email Pro
+
+Personalização das comunicações e notificações do Moodle.
+
+**Escopo técnico e funcionalidades:** Organização de templates, conteúdo das mensagens e fluxos de comunicação educacional.
+
+**Tecnologias e competências:** Moodle · PHP · HTML · mensageria.
+
+---
+
+<a id="cursos-presenciais"></a>
+
+## Cursos Presenciais — local_presencial
+
+Extensão para gestão de sessões de treinamento presencial.
+
+**Escopo técnico e funcionalidades:** Organização de sessões e eventos, controle de presença por QR Code e acompanhamento de frequência.
+
+**Tecnologias e competências:** Moodle local plugins · PHP · MySQL · QR Code.
+
+---
+
+<a id="peso-atividades"></a>
+
+## Peso das Atividades
+
+Ferramenta de apoio à configuração de avaliações.
+
+**Escopo técnico e funcionalidades:** Organização de pesos de atividades e critérios de composição das notas.
+
+**Tecnologias e competências:** Moodle · PHP · livro de notas.
+
+---
+
+<a id="busca-usuarios"></a>
+
+## Busca Avançada de Usuários
+
+Pesquisa administrativa de usuários em plataformas Moodle.
+
+**Escopo técnico e funcionalidades:** Localização de registros por nome, e-mail e identificadores como CPF, conforme permissões administrativas.
+
+**Tecnologias e competências:** Moodle · PHP · MySQL · controle de acesso.
+
+---
+
+<a id="degustacao"></a>
+
+## Degustação de cursos
+
+Controle de acesso temporário a conteúdos educacionais.
+
+**Escopo técnico e funcionalidades:** Fluxos de experimentação de cursos, regras de acesso e permissões.
+
+**Tecnologias e competências:** Moodle · PHP · matrículas e capabilities.
+
+**Situação ou referência:** Em desenvolvimento e homologação.
+
+---
+
+<a id="question-bank-cleaner"></a>
+
+## Question Bank Cleaner
+
+Ferramenta de manutenção do banco de questões.
+
+**Escopo técnico e funcionalidades:** Apoio à organização e manutenção de questões em ambientes educacionais.
+
+**Tecnologias e competências:** Moodle · PHP · question bank.
+
+---
+
+<a id="plugin-hub-server"></a>
+
+## Plugin Hub Server
+
+Infraestrutura de distribuição e gestão de extensões.
+
+**Escopo técnico e funcionalidades:** Centralização de versões, atualização e licenciamento de plugins; comunicação com componentes clientes.
+
+**Tecnologias e competências:** PHP · Moodle · REST API · versionamento.
+
+---
+
+<a id="moodle-connect"></a>
+
+## Moodle Connect
+
+Iniciativa de integração de Moodle com assistentes de inteligência artificial.
+
+**Escopo técnico e funcionalidades:** Exploração de interfaces de comunicação entre ferramentas de IA e serviços do LMS, incluindo MCP.
+
+**Tecnologias e competências:** Moodle Web Services · REST · MCP · IA.
+
+**Situação ou referência:** Iniciativa em desenvolvimento; sem alegação de publicação oficial.
+
+
+---
+
+## Demonstrações e informações
+
+Os itens representam projetos e competências em diferentes estágios. Quando não indicado, o estágio individual não foi validado para este catálogo; não se presume publicação ou conclusão integral. Detalhes de implementação, códigos privados e informações de clientes não são divulgados. Diagramas e descrições são conceituais.
+
+[Contato, propostas e demonstrações](../README.md#contato-profissional)
+
+## Visão conceitual da arquitetura LMS
 
 ```mermaid
 flowchart TD
-    A[Ambiente Moodle] --> B[Tema e navegação]
-    A --> C[Formato de curso]
-    A --> D[Gestão educacional]
-    D --> E[Trilhas e matrículas]
-    D --> F[Acompanhamento de alunos]
-    C --> G[Atividades e conclusão]
-    G --> E
+ A[Moodle] --> B[Tema e formato de curso]
+ A --> C[Gestão educacional]
+ C --> D[Trilhas e matrículas]
+ C --> E[Relatórios e comunicação]
+ B --> F[Atividades e progresso]
 ```
-
-## Extensões e iniciativas complementares
-
-| Solução | Finalidade e área técnica |
-|---|---|
-| Learning Manager / CRM Educacional | Fluxos administrativos, organização de dados e acompanhamento de alunos |
-| Email Pro | Comunicação educacional, personalização de mensagens e notificações |
-| Cursos presenciais | Registro de frequência via QR Code e acompanhamento de participação |
-| Peso das atividades | Configuração de critérios de avaliação e notas |
-| Busca avançada de usuários | Localização de registros administrativos por atributos de identificação |
-| Degustação de cursos | Fluxos de acesso temporário e controle de permissões |
-| Question Bank Cleaner | Organização e manutenção de questões |
-| Course Builder | Autoria e estruturação de cursos com assistência de IA |
-| Moodle Connect | Iniciativa de integração com IA mediante ferramentas e interfaces de comunicação |
-
-## Competências aplicadas
-
-- PHP, MySQL, HTML, CSS, JavaScript e arquitetura de extensões Moodle.
-- Administração, implantação, atualização e personalização de ambientes LMS.
-- Moodle Web Services, integrações REST e automação de processos educacionais.
-- Papéis, permissões, matrículas, grupos, coortes, atividades e relatórios.
-- Design instrucional, SCORM, H5P, avaliações e certificação.
-- Manutenção, backups, ambientes de homologação e segurança de aplicações.
-
-## Demonstrações
-
-O código e os ambientes restritos permanecem privados. A demonstração técnica pode ser combinada mediante contato, observadas as permissões aplicáveis. As iniciativas descritas incluem componentes em diferentes fases de desenvolvimento.
-
-[Contato profissional](../README.md#contato-profissional)
